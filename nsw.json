@@ -1,0 +1,349 @@
+{
+    "sydney": {
+        "name": "Sydney",
+        "population": 5231147
+    },
+    "newcastle": {
+        "name": "Newcastle",
+        "population": 348539
+    },
+    "central_coast": {
+        "name": "Central Coast",
+        "population": 325255
+    },
+    "wollongong": {
+        "name": "Wollongong",
+        "population": 280153
+    },
+    "maitland": {
+        "name": "Maitland",
+        "population": 89597
+    },
+    "tweed_heads": {
+        "name": "Tweed Heads",
+        "population": 63721
+    },
+    "albury": {
+        "name": "Albury",
+        "population": 53677
+    },
+    "coffs_harbour": {
+        "name": "Coffs Harbour",
+        "population": 51069
+    },
+    "wagga_wagga": {
+        "name": "Wagga Wagga",
+        "population": 49686
+    },
+    "port_macquarie": {
+        "name": "Port Macquarie",
+        "population": 47793
+    },
+    "orange": {
+        "name": "Orange",
+        "population": 40127
+    },
+    "dubbo": {
+        "name": "Dubbo",
+        "population": 38783
+    },
+    "queanbeyan": {
+        "name": "Queanbeyan",
+        "population": 37511
+    },
+    "bathurst": {
+        "name": "Bathurst",
+        "population": 36230
+    },
+    "tamworth": {
+        "name": "Tamworth",
+        "population": 35415
+    },
+    "lismore": {
+        "name": "Lismore",
+        "population": 27916
+    },
+    "goulburn": {
+        "name": "Goulburn",
+        "population": 23963
+    },
+    "cessnock": {
+        "name": "Cessnock",
+        "population": 23211
+    },
+    "nowra": {
+        "name": "Nowra",
+        "population": 22584
+    },
+    "armidale": {
+        "name": "Armidale",
+        "population": 21312
+    },
+    "griffith": {
+        "name": "Griffith",
+        "population": 20799
+    },
+    "kurri_kurri": {
+        "name": "Kurri Kurri",
+        "population": 20015
+    },
+    "ballina": {
+        "name": "Ballina",
+        "population": 18532
+    },
+    "taree": {
+        "name": "Taree",
+        "population": 18110
+    },
+    "broken_hill": {
+        "name": "Broken Hill",
+        "population": 17456
+    },
+    "grafton": {
+        "name": "Grafton",
+        "population": 17155
+    },
+    "kiama": {
+        "name": "Kiama",
+        "population": 14761
+    },
+    "forster": {
+        "name": "Forster",
+        "population": 14709
+    },
+    "nelson_bay": {
+        "name": "Nelson Bay",
+        "population": 14593
+    },
+    "ulladulla": {
+        "name": "Ulladulla",
+        "population": 14396
+    },
+    "singleton": {
+        "name": "Singleton",
+        "population": 14229
+    },
+    "raymond_terrace": {
+        "name": "Raymond Terrace",
+        "population": 14081
+    },
+    "bowral": {
+        "name": "Bowral",
+        "population": 13626
+    },
+    "batemans_bay": {
+        "name": "Batemans Bay",
+        "population": 12263
+    },
+    "mudgee":  {
+        "name": "Mudgee",
+        "population": 11563
+    },
+    "lithgow":  {
+        "name": "Lithgow",
+        "population": 11197
+    },
+    "kempsey":  {
+        "name": "Kempsey",
+        "population": 11073
+    },
+    "mittagong":  {
+        "name": "Mittagong",
+        "population": 10931
+    },
+    "muswellbrook":  {
+        "name": "Muswellbrook",
+        "population": 10901
+    },
+    "medowie":  {
+        "name": "Medowie",
+        "population": 10879
+    },
+    "byron_bay":  {
+        "name": "Byron Bay",
+        "population": 10538
+    },
+    "casino":  {
+        "name": "Casino",
+        "population": 9968
+    },
+    "parkes":  {
+        "name": "Parkes",
+        "population": 9832
+    },
+    "murwillumbah":  {
+        "name": "Murwillumbah",
+        "population": 9812
+    },
+    "inverell":  {
+        "name": "Inverell",
+        "population": 9654
+    },
+    "moss_vale":  {
+        "name": "Moss Vale",
+        "population": 8774
+    },
+    "gunnedah":  {
+        "name": "Gunnedah",
+        "population": 8338
+    },
+    "cowra":  {
+        "name": "Cowra",
+        "population": 8254
+    },
+    "merimbula":  {
+        "name": "Merimbula",
+        "population": 8220
+    },
+    "camden_haven":  {
+        "name": "Camden Haven",
+        "population": 8037
+    },
+    "wauchope":  {
+        "name": "Wauchope",
+        "population": 7982
+    },
+    "sanctuary_point":  {
+        "name": "Sanctuary Point",
+        "population": 7874
+    },
+    "young":  {
+        "name": "Young",
+        "population": 7712
+    },
+    "lennox_head":  {
+        "name": "Lennox Head",
+        "population": 7483
+    },
+    "leeton":  {
+        "name": "Leeton",
+        "population": 7437
+    },
+    "pottsville":  {
+        "name": "Pottsville",
+        "population": 7238
+    },
+    "cooranbong":  {
+        "name": "Cooranbong",
+        "population": 7077
+    },
+    "moree":  {
+        "name": "Moree",
+        "population": 7070
+    },
+    "forbes":  {
+        "name": "Forbes",
+        "population": 6837
+    },
+    "estella":  {
+        "name": "Estella",
+        "suburb_of": "wagga_wagga",
+        "population": 6782
+    },
+    "bomaderry":  {
+        "name": "Bomaderry",
+        "population": 6738
+    },
+    "nambucca_heads":  {
+        "name": "Nambucca Heads",
+        "population": 6668
+    },
+    "moama":  {
+        "name": "Moama",
+        "population": 6654
+    },
+    "tumut":  {
+        "name": "Tumut",
+        "population": 6518
+    },
+    "cooma":  {
+        "name": "Cooma",
+        "population": 6447
+    },
+    "deniliquin":  {
+        "name": "Deniliquin",
+        "population": 6431
+    },
+    "tuncurry":  {
+        "name": "Tuncurry",
+        "population": 6376
+    },
+    "yamba":  {
+        "name": "Yamba",
+        "population": 6342
+    },
+    "helensburgh":  {
+        "name": "Helensburgh",
+        "population": 6304
+    },
+    "yass":  {
+        "name": "Yass",
+        "population": 5837
+    },
+    "woolgoolga":  {
+        "name": "Woolgoolga",
+        "population": 5797
+    },
+    "cootamundra":  {
+        "name": "Cootamundra",
+        "population": 5732
+    },
+    "narrabri":  {
+        "name": "Narrabri",
+        "population": 5499
+    },
+    "north_richmond":  {
+        "name": "North Richmond",
+        "population": 5467
+    },
+    "south_west_rocks":  {
+        "name": "South West Rocks",
+        "population": 5443
+    },
+    "glen_innes":  {
+        "name": "Glen Innes",
+        "population": 5184
+    },
+    "alstonville":  {
+        "name": "Alstonville",
+        "population": 5182
+    },
+    "tahmoor":  {
+        "name": "Tahmoor",
+        "population": 5014
+    },
+    "scone":  {
+        "name": "Scone",
+        "population": 5013
+    },
+    "salamander_bay":  {
+        "name": "Salamander Bay",
+        "population": 4991
+    },
+    "junee":  {
+        "name": "Junee",
+        "population": 4882
+    },
+    "silverdale":  {
+        "name": "Silverdale",
+        "population": 4543
+    },
+    "temora":  {
+        "name": "Temora",
+        "population": 4016
+    },
+    "st_georges_basin":  {
+        "name": "St Georges Basin",
+        "population": 3215
+    },
+    "soldiers_point":  {
+        "name": "Soldiers Point",
+        "suburb_of": "salamander_bay",
+        "population": 1564
+    },
+    "warragamba":  {
+        "name": "Warragamba",
+        "suburb_of": "silverdale",
+        "population": 1202
+    }
+}
