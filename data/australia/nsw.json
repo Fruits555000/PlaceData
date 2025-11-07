@@ -328,22 +328,98 @@
         "name": "Silverdale",
         "population": 4543
     },
+    "thirlmere": {
+        "name": "Thirlmere",
+        "population": 4118
+    },
     "temora":  {
         "name": "Temora",
         "population": 4016
     },
+    "picton": {
+        "name": "Picton",
+        "population": 3847
+    },
     "st_georges_basin":  {
         "name": "St Georges Basin",
         "population": 3215
+    },
+    "macksville": {
+        "name": "Macksville",
+        "population": 3023
+    },
+    "oberon": {
+        "name": "Oberon",
+        "population": 2540
+    },
+    "coonabarabran": {
+        "name": "Coonabarabran",
+        "population": 2387
+    },
+    "uralla": {
+        "name": "Uralla",
+        "population": 2385
+    },
+    "guyra": {
+        "name": "Guyra",
+        "population": 2077
+    },
+    "gulgong": {
+        "name": "Gulgong",
+        "population": 2057
     },
     "soldiers_point":  {
         "name": "Soldiers Point",
         "suburb_of": "salamander_bay",
         "population": 1564
     },
+    "karuah": {
+        "name": "Karuah",
+        "population": 1451
+    },
     "warragamba":  {
         "name": "Warragamba",
         "suburb_of": "silverdale",
         "population": 1202
+    },
+    "bulahdelah": {
+        "name": "Bulahdelah",
+        "population": 1163
+    },
+    "merriwa": {
+        "name": "Merriwa",
+        "population": 1042
+    },
+    "jerilderie": {
+        "name": "Jerilderie",
+        "population": 747
+    },
+    "nabiac": {
+        "name": "Nabiac",
+        "population": 656
+    },
+    "gunning": {
+        "name": "Gunning",
+        "population": 604
+    },
+    "baradine": {
+        "name": "Baradine",
+        "population": 586
+    },
+    "tintenbar": {
+        "name": "Tintenbar",
+        "population": 499
+    },
+    "coolongolook": {
+        "name": "Coolongolook",
+        "population": 382
+    },
+    "paterson": {
+        "name": "Paterson",
+        "population": 345
+    },
+    "grong_grong": {
+        "name": "Grong Grong",
+        "population": 287
     }
 }
